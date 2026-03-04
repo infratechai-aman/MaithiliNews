@@ -1,0 +1,1 @@
+self.__REACT_LOADABLE_MANIFEST='{"components\\\\HomePage.jsx -> @/lib/newsData":{"id":8142,"files":[]}}';

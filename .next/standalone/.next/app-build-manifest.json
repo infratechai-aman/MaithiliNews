@@ -1,0 +1,66 @@
+{
+  "pages": {
+    "/_not-found/page": [
+      "static/chunks/webpack-d56ec2cae642097d.js",
+      "static/chunks/fd9d1056-51face16839d2cb0.js",
+      "static/chunks/23-53c3482e926207dd.js",
+      "static/chunks/main-app-61b3ea8eadace14c.js",
+      "static/chunks/app/_not-found/page-f516ed4e496d0f19.js"
+    ],
+    "/layout": [
+      "static/chunks/webpack-d56ec2cae642097d.js",
+      "static/chunks/fd9d1056-51face16839d2cb0.js",
+      "static/chunks/23-53c3482e926207dd.js",
+      "static/chunks/main-app-61b3ea8eadace14c.js",
+      "static/css/d5f9a77e1ffdac79.css",
+      "static/css/dbc4c86499f5d44e.css",
+      "static/chunks/208-50a10310107a9fc1.js",
+      "static/chunks/504-9d377980d2898fe5.js",
+      "static/chunks/app/layout-21e75de83e99d3eb.js"
+    ],
+    "/reporter/page": [
+      "static/chunks/webpack-d56ec2cae642097d.js",
+      "static/chunks/fd9d1056-51face16839d2cb0.js",
+      "static/chunks/23-53c3482e926207dd.js",
+      "static/chunks/main-app-61b3ea8eadace14c.js",
+      "static/chunks/d94474cc-7764fa4d595fc1a7.js",
+      "static/chunks/ebf8faf4-f1c2b71d939220a8.js",
+      "static/chunks/208-50a10310107a9fc1.js",
+      "static/chunks/660-5b77f1616d2f3849.js",
+      "static/chunks/912-c53209af7e2d4bad.js",
+      "static/chunks/919-29f788d1245ad101.js",
+      "static/chunks/app/reporter/page-765a1ad35e8333b9.js"
+    ],
+    "/adminRiyazStarNews/page": [
+      "static/chunks/webpack-d56ec2cae642097d.js",
+      "static/chunks/fd9d1056-51face16839d2cb0.js",
+      "static/chunks/23-53c3482e926207dd.js",
+      "static/chunks/main-app-61b3ea8eadace14c.js",
+      "static/chunks/d94474cc-7764fa4d595fc1a7.js",
+      "static/chunks/ebf8faf4-f1c2b71d939220a8.js",
+      "static/chunks/208-50a10310107a9fc1.js",
+      "static/chunks/660-5b77f1616d2f3849.js",
+      "static/chunks/47-a847126a75d2e81f.js",
+      "static/chunks/504-9d377980d2898fe5.js",
+      "static/chunks/912-c53209af7e2d4bad.js",
+      "static/chunks/449-a0393add4859e492.js",
+      "static/chunks/app/adminRiyazStarNews/page-f536baf7cc71eac3.js"
+    ],
+    "/page": [
+      "static/chunks/webpack-d56ec2cae642097d.js",
+      "static/chunks/fd9d1056-51face16839d2cb0.js",
+      "static/chunks/23-53c3482e926207dd.js",
+      "static/chunks/main-app-61b3ea8eadace14c.js",
+      "static/chunks/d94474cc-7764fa4d595fc1a7.js",
+      "static/chunks/ebf8faf4-f1c2b71d939220a8.js",
+      "static/chunks/208-50a10310107a9fc1.js",
+      "static/chunks/660-5b77f1616d2f3849.js",
+      "static/chunks/47-a847126a75d2e81f.js",
+      "static/chunks/77-e5587120ebb53b89.js",
+      "static/chunks/912-c53209af7e2d4bad.js",
+      "static/chunks/449-a0393add4859e492.js",
+      "static/chunks/919-29f788d1245ad101.js",
+      "static/chunks/app/page-89bcd91486b681bb.js"
+    ]
+  }
+}
